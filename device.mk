@@ -28,3 +28,6 @@ PRODUCT_PACKAGES += \
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
+
+# MIUI Camera
+$(call inherit-product-if-exists, device/xiaomi/miuicamera-ingres/device.mk)
