@@ -28,3 +28,6 @@ TARGET_SCREEN_DENSITY := 395
 
 # MIUI Camera
 -include device/xiaomi/miuicamera-ingres/BoardConfig.mk
+
+# Include recovery in A/B OTA updates
+AB_OTA_PARTITIONS += recovery
